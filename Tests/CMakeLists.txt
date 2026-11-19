@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(WuxiaRulesTests LANGUAGES CXX)
+enable_testing()
+add_executable(combat_rules_test combat_rules_test.cpp)
+target_compile_features(combat_rules_test PRIVATE cxx_std_17)
+target_include_directories(combat_rules_test PRIVATE ../Source/WuxiaDemo)
+add_test(NAME combat_rules COMMAND combat_rules_test)

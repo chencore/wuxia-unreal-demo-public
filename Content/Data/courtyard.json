@@ -1,0 +1,1719 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "name": "SM_StoneTile",
+      "fbx": "ArtSource/Exports/SM_StoneTile.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_CourtMedallion",
+      "fbx": "ArtSource/Exports/SM_CourtMedallion.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_CourtyardWall",
+      "fbx": "ArtSource/Exports/SM_CourtyardWall.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_WallPost",
+      "fbx": "ArtSource/Exports/SM_WallPost.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_MountainGate",
+      "fbx": "ArtSource/Exports/SM_MountainGate.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_JadePavilion",
+      "fbx": "ArtSource/Exports/SM_JadePavilion.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_StoneSteps",
+      "fbx": "ArtSource/Exports/SM_StoneSteps.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_BambooCluster",
+      "fbx": "ArtSource/Exports/SM_BambooCluster.fbx",
+      "collision": false
+    },
+    {
+      "name": "SM_RedLantern",
+      "fbx": "ArtSource/Exports/SM_RedLantern.fbx",
+      "collision": false
+    },
+    {
+      "name": "SM_ScholarsRock",
+      "fbx": "ArtSource/Exports/SM_ScholarsRock.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_AncientStele",
+      "fbx": "ArtSource/Exports/SM_AncientStele.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_TrainingDummy",
+      "fbx": "ArtSource/Exports/SM_TrainingDummy.fbx",
+      "collision": true
+    },
+    {
+      "name": "SM_JadeSword",
+      "fbx": "ArtSource/Exports/SM_JadeSword.fbx",
+      "collision": false
+    },
+    {
+      "name": "SM_JadePlanter",
+      "fbx": "ArtSource/Exports/SM_JadePlanter.fbx",
+      "collision": true
+    }
+  ],
+  "placements": [
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -1200,
+        -1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -1200,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -1200,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -1200,
+        1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -400,
+        -1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -400,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -400,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        -400,
+        1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        400,
+        -1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        400,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        400,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        400,
+        1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        1200,
+        -1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        1200,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        1200,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneTile",
+      "location": [
+        1200,
+        1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtMedallion",
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1400,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1400,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1000,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1000,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -600,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -600,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -200,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        200,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        600,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        600,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1000,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1000,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1400,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1400,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        -1400,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        -1400,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        -1000,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        -1000,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        -600,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        -600,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        -200,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        -200,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        200,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        200,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        600,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        600,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        1000,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        1000,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        -1560.0,
+        1400,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_CourtyardWall",
+      "location": [
+        1560.0,
+        1400,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        -1560.0,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        -1560.0,
+        -780.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        -1560.0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        -1560.0,
+        780.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        -1560.0,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        1560.0,
+        -1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        1560.0,
+        -780.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        1560.0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        1560.0,
+        780.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_WallPost",
+      "location": [
+        1560.0,
+        1560.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_MountainGate",
+      "location": [
+        0,
+        -1540.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_JadePavilion",
+      "location": [
+        -920.0,
+        1080.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_StoneSteps",
+      "location": [
+        -920.0,
+        765.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        1300,
+        1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        -1300,
+        1300,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        1300,
+        -1200,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        -1300,
+        -1100,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        1200,
+        500,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        -1300,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        700,
+        1300,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_BambooCluster",
+      "location": [
+        1300,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        -320.0,
+        -1360.0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        320.0,
+        -1360.0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        -600,
+        640.0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        -1250.0,
+        640.0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        620.0,
+        1080.0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        1080.0,
+        -980.0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        -1100,
+        -780.0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_RedLantern",
+      "location": [
+        1100,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_ScholarsRock",
+      "location": [
+        1200,
+        1100,
+        0
+      ],
+      "rotation": [
+        0,
+        35,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_ScholarsRock",
+      "location": [
+        -1250.0,
+        1220.0,
+        0
+      ],
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "asset": "SM_ScholarsRock",
+      "location": [
+        1180.0,
+        -1100,
+        0
+      ],
+      "rotation": [
+        0,
+        100,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_ScholarsRock",
+      "location": [
+        -1250.0,
+        -900,
+        0
+      ],
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_ScholarsRock",
+      "location": [
+        1100,
+        400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    {
+      "asset": "SM_JadePlanter",
+      "location": [
+        -1250.0,
+        -400,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_JadePlanter",
+      "location": [
+        1250.0,
+        -500,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_JadePlanter",
+      "location": [
+        -500,
+        1280.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "asset": "SM_JadePlanter",
+      "location": [
+        500,
+        1280.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "materials": {
+    "M_Stone": {
+      "base_color": [
+        0.31,
+        0.37,
+        0.35,
+        1
+      ],
+      "roughness": 0.86,
+      "metallic": 0
+    },
+    "M_Wood": {
+      "base_color": [
+        0.13,
+        0.055,
+        0.035,
+        1
+      ],
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    "M_Roof": {
+      "base_color": [
+        0.025,
+        0.13,
+        0.14,
+        1
+      ],
+      "roughness": 0.48,
+      "metallic": 0
+    },
+    "M_Bamboo": {
+      "base_color": [
+        0.13,
+        0.27,
+        0.09,
+        1
+      ],
+      "roughness": 0.65,
+      "metallic": 0
+    },
+    "M_Leaf": {
+      "base_color": [
+        0.07,
+        0.22,
+        0.12,
+        1
+      ],
+      "roughness": 0.8,
+      "metallic": 0
+    },
+    "M_Red": {
+      "base_color": [
+        0.52,
+        0.035,
+        0.025,
+        1
+      ],
+      "roughness": 0.43,
+      "metallic": 0
+    },
+    "M_Gold": {
+      "base_color": [
+        0.75,
+        0.43,
+        0.12,
+        1
+      ],
+      "roughness": 0.33,
+      "metallic": 1
+    },
+    "M_Jade": {
+      "base_color": [
+        0.18,
+        0.44,
+        0.36,
+        1
+      ],
+      "roughness": 0.28,
+      "metallic": 0
+    },
+    "M_Metal": {
+      "base_color": [
+        0.55,
+        0.65,
+        0.66,
+        1
+      ],
+      "roughness": 0.28,
+      "metallic": 1
+    },
+    "M_Plaster": {
+      "base_color": [
+        0.68,
+        0.64,
+        0.49,
+        1
+      ],
+      "roughness": 0.94,
+      "metallic": 0
+    },
+    "M_StoneLight": {
+      "base_color": [
+        0.45,
+        0.48,
+        0.41,
+        1
+      ],
+      "roughness": 0.87,
+      "metallic": 0
+    }
+  }
+}

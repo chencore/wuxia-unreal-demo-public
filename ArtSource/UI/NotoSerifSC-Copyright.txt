@@ -1,0 +1,5 @@
+Copyright 2017-2024 Adobe (http://www.adobe.com/).
+Noto is a trademark of Google Inc.
+
+Transcribed from the unmodified NotoSerifSC-Regular.otf font name table.
+This font is licensed under the SIL Open Font License 1.1; see OFL.txt.

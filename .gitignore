@@ -1,0 +1,35 @@
+# Unreal build artifacts and machine-specific editor data.
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Content/Developers/
+/Config/User*.ini
+*.sln
+*.xcodeproj/
+*.xcworkspace/
+.vs/
+.idea/
+.vscode/
+
+# Local scripts and art caches.
+__pycache__/
+*.py[cod]
+/Tests/.build/
+*.blend[0-9]*
+.DS_Store
+.env
+.env.*
+*.zip
+*.7z
+*.rar
+/Docs/Preview/
+/Docs/*-report.json
+
+# Local editions that use separately supplied art.
+/ArtSource/Quality/
+/ArtSource/MarketExports/
+/ArtSource/MarketPolish/
+/Content/Wuxia/Quality/
+/Content/Wuxia/Market/
+/Content/Wuxia/MarketPolish/
