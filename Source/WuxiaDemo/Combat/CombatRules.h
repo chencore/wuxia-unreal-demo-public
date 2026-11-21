@@ -139,23 +139,56 @@ enum class TrialPhase { Ready, Running, Won, Lost, Error };
 struct Trial {
     TrialPhase Phase = TrialPhase::Ready;
     std::uint32_t Generation = 0;
-    int Wave = 0, Remaining = 0, WaveCount = 2;
+    int Wave = 0, Remaining = 0, WaveCount = 0, Defeated = 0;
+
     bool AcceptsGameplay() const { return Phase == TrialPhase::Ready || Phase == TrialPhase::Running; }
-    bool Start(int waves) {
+
+    void Reset() {
+        Phase = TrialPhase::Ready;
+        Wave = Remaining = WaveCount = Defeated = 0;
+        StartedAt = FinishedAfter = 0;
+    }
+
+    bool Start(int waves, double now) {
         if (Phase == TrialPhase::Running || waves <= 0) return false;
-        ++Generation; Phase = TrialPhase::Running; Wave = Remaining = 0; WaveCount = waves; return true;
-    }
-    void Spawned(int count) {
-        if (Phase != TrialPhase::Running) return;
-        Remaining = count;
-        if (count <= 0) Phase = TrialPhase::Error;
-    }
-    bool EnemyDown(std::uint32_t generation) {
-        if (generation != Generation || Phase != TrialPhase::Running || Remaining <= 0) return false;
-        if (--Remaining > 0) return false;
-        if (++Wave >= WaveCount) Phase = TrialPhase::Won;
+        Reset();
+        ++Generation;
+        WaveCount = waves;
+        StartedAt = now;
+        Phase = TrialPhase::Running;
         return true;
     }
-    void Fail() { if (Phase == TrialPhase::Running) Phase = TrialPhase::Lost; }
+
+    double ElapsedSeconds(double now) const {
+        return Phase == TrialPhase::Running ? std::max(0.0, now - StartedAt) : FinishedAfter;
+    }
+
+    void Spawned(int count, int expected, double now) {
+        if (Phase != TrialPhase::Running) return;
+        Remaining = count;
+        if (count <= 0 || count != expected) Finish(TrialPhase::Error, now);
+    }
+
+    bool EnemyDown(std::uint32_t generation, double now) {
+        if (generation != Generation || Phase != TrialPhase::Running || Remaining <= 0) return false;
+        ++Defeated;
+        if (--Remaining > 0) return false;
+        if (++Wave >= WaveCount) Finish(TrialPhase::Won, now);
+        return true;
+    }
+
+    void Fail(double now) {
+        if (Phase == TrialPhase::Running) Finish(TrialPhase::Lost, now);
+        else if (Phase == TrialPhase::Ready) Phase = TrialPhase::Lost;
+    }
+
+private:
+    double StartedAt = 0;
+    double FinishedAfter = 0;
+
+    void Finish(TrialPhase phase, double now) {
+        FinishedAfter = ElapsedSeconds(now);
+        Phase = phase;
+    }
 };
 }

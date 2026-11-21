@@ -56,11 +56,11 @@ void AWuxiaTrialDirector::StartTrial()
         PC->bShowMouseCursor=false; PC->SetInputMode(FInputModeGameOnly());
     }
     const int32 Waves=Encounter && !Encounter->Waves.IsEmpty() ? Encounter->Waves.Num() : 2;
-    if (State.Start(Waves)) SpawnWave();
+    if (State.Start(Waves, GetWorld()->GetTimeSeconds())) SpawnWave();
 }
 void AWuxiaTrialDirector::Restart()
 {
-    ClearEnemies(); State.Phase=wuxia::TrialPhase::Ready;
+    ClearEnemies(); State.Reset();
     if (auto* Hero=Cast<AWuxiaCharacter>(UGameplayStatics::GetPlayerPawn(this,0))) {
         Hero->Restore(); Hero->Targeting->Target.Reset(); Hero->SetActorLocation(FVector(0,-650,105),false,nullptr,ETeleportType::TeleportPhysics);
         Hero->SetActorRotation(FRotator(0,90,0));
@@ -79,8 +79,9 @@ void AWuxiaTrialDirector::SpawnWave()
         Wave.Enemy=LoadObject<UWuxiaEnemyDefinition>(nullptr,State.Wave==0
             ? TEXT("/Game/Wuxia/Data/DA_Bandit.DA_Bandit") : TEXT("/Game/Wuxia/Data/DA_Elite.DA_Elite"));
     }
+    const int32 Expected = FMath::Clamp(Wave.Count,1,12);
     int32 Count=0;
-    for (int32 I=0; I<FMath::Clamp(Wave.Count,1,12); ++I) {
+    for (int32 I=0; I<Expected; ++I) {
         const float Angle=I*2.39996f;
         const FVector Location(FMath::Cos(Angle)*360,100+FMath::Sin(Angle)*360,105);
         FActorSpawnParameters P; P.SpawnCollisionHandlingOverride=ESpawnActorCollisionHandlingMethod::AdjustIfPossibleButDontSpawnIfColliding;
@@ -94,23 +95,25 @@ void AWuxiaTrialDirector::SpawnWave()
         Enemy->Attributes->OnDied.AddDynamic(this,&AWuxiaTrialDirector::EnemyDied);
         SpawnedEnemies.Add(Enemy); Alive.Add(Enemy); ++Count;
     }
-    State.Spawned(Count);
-    // Partial spawn must not silently reduce encounter difficulty.
-    if (Count!=FMath::Clamp(Wave.Count,1,12)) State.Phase=wuxia::TrialPhase::Error;
+    State.Spawned(Count, Expected, GetWorld()->GetTimeSeconds());
+    if (State.Phase==wuxia::TrialPhase::Error) {
+        if (auto* PC=UGameplayStatics::GetPlayerController(this,0)) {
+            PC->bShowMouseCursor=true; PC->SetInputMode(FInputModeGameAndUI());
+        }
+    }
 }
 void AWuxiaTrialDirector::EnemyDied(AActor* Enemy)
 {
     if (bResetting || !Alive.Contains(Enemy)) return;
     Alive.Remove(Enemy);
-    if (State.EnemyDown(State.Generation) && State.Phase==wuxia::TrialPhase::Running) SpawnWave();
+    if (State.EnemyDown(State.Generation, GetWorld()->GetTimeSeconds()) && State.Phase==wuxia::TrialPhase::Running) SpawnWave();
     if (State.Phase==wuxia::TrialPhase::Won) {
         if (auto* PC=UGameplayStatics::GetPlayerController(this,0)) { PC->bShowMouseCursor=true; PC->SetInputMode(FInputModeGameAndUI()); }
     }
 }
 void AWuxiaTrialDirector::PlayerDied(AActor*)
 {
-    State.Fail();
-    if (State.Phase==wuxia::TrialPhase::Ready) State.Phase=wuxia::TrialPhase::Lost;
+    State.Fail(GetWorld()->GetTimeSeconds());
     if (auto* PC=UGameplayStatics::GetPlayerController(this,0)) { PC->bShowMouseCursor=true; PC->SetInputMode(FInputModeGameAndUI()); }
 }
 FText AWuxiaTrialDirector::InteractionText_Implementation() const
@@ -118,14 +121,18 @@ FText AWuxiaTrialDirector::InteractionText_Implementation() const
     return FText::FromString(State.Phase==wuxia::TrialPhase::Running ? TEXT("试剑进行中") : TEXT("E  开启试剑"));
 }
 void AWuxiaTrialDirector::Interact_Implementation(AActor*) { StartTrial(); }
+double AWuxiaTrialDirector::GetElapsedSeconds() const
+{
+    return State.ElapsedSeconds(GetWorld()->GetTimeSeconds());
+}
 FString AWuxiaTrialDirector::Objective() const
 {
     switch (State.Phase) {
-    case wuxia::TrialPhase::Ready: return TEXT("到街北石碑旁按 E 开启试剑");
+    case wuxia::TrialPhase::Ready: return TEXT("到北侧石碑旁按 E 开启试剑");
     case wuxia::TrialPhase::Running: return FString::Printf(TEXT("第 %d / %d 阵 · 尚余 %d 名对手"),State.Wave+1,State.WaveCount,State.Remaining);
-    case wuxia::TrialPhase::Won: return TEXT("两阵皆破，试剑告捷");
+    case wuxia::TrialPhase::Won: return TEXT("诸阵皆破，试剑告捷");
     case wuxia::TrialPhase::Lost: return TEXT("胜败寻常，可再赴试剑");
-    default: return TEXT("试剑未成，可返回街口重开");
+    default: return TEXT("试剑未成，可回起点重开");
     }
 }
 AWuxiaTrainingDummy::AWuxiaTrainingDummy()

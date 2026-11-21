@@ -24,6 +24,8 @@ public:
     virtual void BeginPlay() override;
     static AWuxiaTrialDirector* Find(UWorld* World);
     FString Objective() const;
+    UFUNCTION(BlueprintPure, Category="Trial") double GetElapsedSeconds() const;
+    UFUNCTION(BlueprintPure, Category="Trial") int32 GetDefeatedCount() const { return State.Defeated; }
 private:
     UPROPERTY() TArray<TObjectPtr<AWuxiaCharacter>> SpawnedEnemies;
     TSet<TWeakObjectPtr<AActor>> Alive;

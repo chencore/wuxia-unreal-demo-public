@@ -25,6 +25,12 @@ const FLinearColor Ink = FLinearColor(FColor(47,35,24));
 const FLinearColor SealInk = FLinearColor(FColor(125,45,33));
 const FLinearColor PaleInk = FLinearColor(FColor(112,88,58));
 
+FString FormatTrialTime(double ElapsedSeconds)
+{
+    const int32 Seconds = FMath::FloorToInt32(ElapsedSeconds);
+    return FString::Printf(TEXT("%02d:%02d"), Seconds/60, Seconds%60);
+}
+
 FString LocationName(const AWuxiaTrialDirector* Trial, bool bMarket)
 {
     if (bMarket) return TEXT("雨歇集市");
@@ -165,7 +171,10 @@ void AWuxiaHUD::DrawJournal(const AWuxiaTrialDirector* Trial, const AWuxiaMarket
     {
         Panel(X,25,W,75);
         Label(TEXT("试剑"),X+19,37,.93f,Ivory);
-        Rule(X+77,51,X+W-19,51,QuietBrass);
+        const bool bRunning = Trial->State.Phase == wuxia::TrialPhase::Running;
+        Rule(X+77,51,X+W-(bRunning ? 91 : 19),51,QuietBrass);
+        if (bRunning)
+            Label(FormatTrialTime(Trial->GetElapsedSeconds()),X+W-19,42,.72f,Reed,Align::Right);
         TextLines(Trial->Objective(),X+19,66,W-38,.69f,22,Reed);
     }
     if (Errand)
@@ -280,10 +289,17 @@ void AWuxiaHUD::DrawMenu(const AWuxiaPlayerController& PC, const AWuxiaTrialDire
         Phase==wuxia::TrialPhase::Error ? TEXT("试剑未成") : TEXT("胜败寻常");
     Label(Title,Width*.5f,Y+26,1.76f,Ink,Align::Center);
     Rule(X+52,Y+82,X+W-52,Y+82,PaleInk);
-    const TCHAR* Caption = bCanResume ? TEXT("可继续行走，或回到街口重开试剑。") :
-        Phase==wuxia::TrialPhase::Won ? TEXT("两阵皆破，试剑告捷。") : TEXT("回到街口，可再赴试剑。");
+    const TCHAR* Caption = bCanResume ? TEXT("可继续行走，或回到起点重开试剑。") :
+        Phase==wuxia::TrialPhase::Won ? TEXT("诸阵皆破，试剑告捷。") : TEXT("回到起点，可再赴试剑。");
     Label(Caption,Width*.5f,Y+101,.84f,Ink,Align::Center);
-    if (bCanResume) ResumeBox=Button(TEXT("继续行走   Esc"),X+61,Y+143,W-122,46,true);
+    if (bCanResume)
+        ResumeBox=Button(TEXT("继续行走   Esc"),X+61,Y+143,W-122,46,true);
+    else if (Trial->State.WaveCount > 0)
+    {
+        const FString Summary = FString::Printf(TEXT("用时 %s   ·   击败 %d 名   ·   通过 %d / %d 阵"),
+            *FormatTrialTime(Trial->GetElapsedSeconds()),Trial->GetDefeatedCount(),Trial->State.Wave,Trial->State.WaveCount);
+        Label(Summary,Width*.5f,Y+152,.76f,SealInk,Align::Center);
+    }
     RestartBox=Button(TEXT("重开试剑   Enter"),X+61,Y+204,W-122,46,!bCanResume);
 }
 
