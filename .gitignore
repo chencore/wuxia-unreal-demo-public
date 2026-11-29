@@ -26,10 +26,9 @@ __pycache__/
 /Docs/Preview/
 /Docs/*-report.json
 
-# Local editions that use separately supplied art.
-/ArtSource/Quality/
-/ArtSource/MarketExports/
-/ArtSource/MarketPolish/
-/Content/Wuxia/Quality/
-/Content/Wuxia/Market/
-/Content/Wuxia/MarketPolish/
+# Working files produced by the motion bake.
+/ArtSource/Quality/XiakeMotion/XiakeMotion.blend
+/Docs/*-play.json
+/Docs/*-import.json
+/Content/Wuxia/Quality/Cultivator/
+/Content/Wuxia/Quality/Hero/

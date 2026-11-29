@@ -1,8 +1,6 @@
-# 竹庭试剑
+# 雨歇集市 · 竹庭试剑
 
-基于 Unreal Engine 5.8 和 Blender 的单机第三人称武侠 Demo。在庭院练剑，走到北侧石碑开启两波试剑，最后迎战会蓄力重斩的队长。
-
-这个仓库包含可直接打开的庭院地图、项目原创场景、占位角色和中文 HUD。使用外部模型搭建的「雨歇集市」是本地版本。
+基于 Unreal Engine 5.8 和 Blender 的单机第三人称武侠 Demo。操控侠客穿行古代集市，到茶摊接下委托，或到北侧石碑挑战两波对手。主角和守卫使用浅青与深色两套服饰，支持三段剑招、闪避、格挡和弹反。
 
 ## 启动
 
@@ -13,7 +11,7 @@
    python3 Tools/project.py build --engine "/Users/Shared/Epic Games/UE_5.8"
    ```
 
-3. 打开 [WuxiaDemo.uproject](WuxiaDemo.uproject)，点击 **Play**。默认地图是 `/Game/Wuxia/Maps/L_BambooCourtyard`。
+3. 打开 [WuxiaDemo.uproject](WuxiaDemo.uproject)，点击 **Play**。默认地图是 `/Game/Wuxia/MarketPolish/Maps/L_RainMarket`。原竹庭关卡位于 `/Game/Wuxia/Maps/L_BambooCourtyard`。
 
 也可以设置 `UE_ROOT` 后用 `python3 Tools/project.py open` 启动。需要测试 **Esc** 暂停时使用 Standalone Game，因为编辑器可能把 Esc 用于结束 PIE。
 
@@ -46,6 +44,10 @@ python3 Tools/project.py engine-tests --engine "/Users/Shared/Epic Games/UE_5.8"
 第一条命令运行可脱离 Unreal 的规则测试，并检查 FBX、清单和 Python 语法。第二条运行 Unreal 自动化测试，报告在 `Saved/Automation`。
 
 庭院源文件位于 [ArtSource](ArtSource)，Blender 和 Unreal 的 Python 脚本位于 [Tools](Tools)。若要修改并重建庭院，可以用 Blender 运行 `Tools/Blender/build_courtyard.py`，再运行 `python3 Tools/project.py setup --engine <UE 安装目录>`。重建会刷新生成资产并替换带 `WuxiaGenerated` 标签的地图对象，建议保存自己的地图副本后再执行。
+
+## 集市和侠客源文件
+
+[C1794 集市](ArtSource/C1794/AncientMarket.blend)与同目录的 SourceTextures 共同构成可编辑场景。[侠客源场景](ArtSource/Quality/Xiake.blend)包含角色、骨架和基础动作。用 Blender 打开侠客场景并运行 `Tools/Blender/polish_xiake_motion.py` 可重新生成游戏动作，再在 Unreal 编辑器运行 `Tools/Unreal/import_xiake_motion.py` 导入。衣料纹样的生成脚本为 `Tools/UI/build_xiake_brocade.py`，使用 Pillow 和 NumPy。
 
 ## 许可
 

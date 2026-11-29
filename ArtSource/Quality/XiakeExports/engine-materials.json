@@ -1,0 +1,142 @@
+[
+  {
+    "part": "lian",
+    "name": "M_Xiake_lian",
+    "masked": false,
+    "color": "T_Xiake_lian_Color",
+    "normal": "T_Xiake_lian_Normal",
+    "orm": "T_Xiake_lian_ORM"
+  },
+  {
+    "part": "bozi",
+    "name": "M_Xiake_bozi",
+    "masked": false,
+    "color": "T_Xiake_bozi_Color",
+    "normal": "T_Xiake_bozi_Normal",
+    "orm": "T_Xiake_bozi_ORM"
+  },
+  {
+    "part": "yanjing",
+    "name": "M_Xiake_yanjing",
+    "masked": false,
+    "color": "T_Xiake_yanjing_Color",
+    "normal": "T_Xiake_yanjing_Normal",
+    "orm": "T_Xiake_yanjing_ORM"
+  },
+  {
+    "part": "shangyi",
+    "name": "M_Xiake_shangyi",
+    "masked": false,
+    "color": "T_Xiake_shangyi_Color",
+    "normal": "T_Xiake_shangyi_Normal",
+    "orm": "T_Xiake_shangyi_ORM"
+  },
+  {
+    "part": "kuzi",
+    "name": "M_Xiake_kuzi",
+    "masked": false,
+    "color": "T_Xiake_kuzi_Color",
+    "normal": "T_Xiake_kuzi_Normal",
+    "orm": "T_Xiake_kuzi_ORM"
+  },
+  {
+    "part": "toushi",
+    "name": "M_Xiake_toushi",
+    "masked": false,
+    "color": "T_Xiake_toushi_Color",
+    "normal": "T_Xiake_toushi_Normal",
+    "orm": "T_Xiake_toushi_ORM"
+  },
+  {
+    "part": "yao",
+    "name": "M_Xiake_yao",
+    "masked": false,
+    "color": "T_Xiake_yao_Color",
+    "normal": "T_Xiake_yao_Normal",
+    "orm": "T_Xiake_yao_ORM"
+  },
+  {
+    "part": "masheng",
+    "name": "M_Xiake_masheng",
+    "masked": false,
+    "color": "T_Xiake_masheng_Color",
+    "normal": "T_Xiake_masheng_Normal",
+    "orm": "T_Xiake_masheng_ORM"
+  },
+  {
+    "part": "shou",
+    "name": "M_Xiake_shou",
+    "masked": false,
+    "color": "T_Xiake_shou_Color",
+    "normal": "T_Xiake_shou_Normal",
+    "orm": "T_Xiake_shou_ORM"
+  },
+  {
+    "part": "toufa",
+    "name": "M_Xiake_toufa",
+    "masked": true,
+    "color": "T_Xiake_toufa_Color",
+    "normal": "T_Xiake_toufa_Normal",
+    "orm": "T_Xiake_toufa_ORM"
+  },
+  {
+    "part": "toupi",
+    "name": "M_Xiake_toupi",
+    "masked": false,
+    "color": "T_Xiake_toupi_Color",
+    "normal": "T_Xiake_toupi_Normal",
+    "orm": "T_Xiake_toupi_ORM"
+  },
+  {
+    "part": "meimao",
+    "name": "M_Xiake_meimao",
+    "masked": true,
+    "color": "T_Xiake_meimao_Color",
+    "normal": "T_Xiake_meimao_Normal",
+    "orm": "T_Xiake_meimao_ORM"
+  },
+  {
+    "name": "M_Xiake_Cultivator_2",
+    "constant_color": [
+      0.36000001430511475,
+      0.44999998807907104,
+      0.5199999809265137,
+      1.0
+    ],
+    "roughness": 0.3400000035762787,
+    "metallic": 0.8500000238418579
+  },
+  {
+    "name": "M_Xiake_Cultivator_1",
+    "constant_color": [
+      0.36000001430511475,
+      0.2199999988079071,
+      0.07000000029802322,
+      1.0
+    ],
+    "roughness": 0.3400000035762787,
+    "metallic": 0.75
+  },
+  {
+    "name": "M_Xiake_Xiake_Cultivator_1",
+    "constant_color": [
+      0.36000001430511475,
+      0.2199999988079071,
+      0.07000000029802322,
+      1.0
+    ],
+    "roughness": 0.3400000035762787,
+    "metallic": 0.75
+  },
+  {
+    "name": "M_Xiake_Cultivator_0",
+    "constant_color": [
+      0.03500000014901161,
+      0.02500000037252903,
+      0.02199999988079071,
+      1.0
+    ],
+    "roughness": 0.699999988079071,
+    "metallic": 0.0
+  }
+]
