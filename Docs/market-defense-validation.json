@@ -1,0 +1,26 @@
+{
+  "scope": "Actual Rain Market PIE duel using the mapped Guard action and real sweeps",
+  "checks": {
+    "right_mouse_is_mapped_to_guard": true,
+    "first_wave_contains_two_wardens": true,
+    "second_wave_is_configured_captain": true,
+    "captain_telegraphs_before_damage": true,
+    "captain_visibly_raises_weapon": true,
+    "guard_animates_held_sword": true,
+    "heavy_guard_reduces_health_damage": true,
+    "heavy_guard_costs_energy": true,
+    "guard_feedback_is_visible": true,
+    "timed_deflection_prevents_damage": true,
+    "deflection_interrupts_captain": true,
+    "counter_starts_from_guard": true,
+    "counter_bonus_applies_to_real_hit": true,
+    "captain_stays_open_after_deflection": true,
+    "held_guard_resumes_after_counter_recovery": true,
+    "releasing_guard_restores_movement": true,
+    "restart_clears_guard_and_counter": true
+  },
+  "guard_chip_damage": 14.28,
+  "captain_raised_hand_cm_above_capsule_center": 92.97,
+  "counter_damage": 20.25,
+  "pass": true
+}

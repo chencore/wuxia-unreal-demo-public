@@ -1,0 +1,17 @@
+{
+  "A_Xiake_Guard": {
+    "frames": 38,
+    "seconds": 1.2666666666666666,
+    "loop": true
+  },
+  "A_Xiake_Parry": {
+    "frames": 16,
+    "seconds": 0.5333333333333333,
+    "loop": false
+  },
+  "A_Xiake_Heavy": {
+    "frames": 44,
+    "seconds": 1.4666666666666666,
+    "loop": false
+  }
+}

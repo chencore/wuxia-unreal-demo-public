@@ -2,6 +2,8 @@
 
 基于 Unreal Engine 5.8 和 Blender 的单机第三人称武侠 Demo。操控侠客穿行古代集市，到茶摊接下委托，或到北侧石碑挑战两波对手。主角和守卫使用浅青与深色两套服饰，支持三段剑招、闪避、格挡和弹反。
 
+![侠客在雨歇集市的实机画面](Docs/xiake-rain-market.jpg)
+
 ## 启动
 
 1. 安装 Unreal Engine 5.8、对应平台的 C++ 工具链和 Python 3。本仓库在 macOS 和 UE 5.8.4 上验证。
@@ -47,7 +49,7 @@ python3 Tools/project.py engine-tests --engine "/Users/Shared/Epic Games/UE_5.8"
 
 ## 集市和侠客源文件
 
-[C1794 集市](ArtSource/C1794/AncientMarket.blend)与同目录的 SourceTextures 共同构成可编辑场景。[侠客源场景](ArtSource/Quality/Xiake.blend)包含角色、骨架和基础动作。用 Blender 打开侠客场景并运行 `Tools/Blender/polish_xiake_motion.py` 可重新生成游戏动作，再在 Unreal 编辑器运行 `Tools/Unreal/import_xiake_motion.py` 导入。衣料纹样的生成脚本为 `Tools/UI/build_xiake_brocade.py`，使用 Pillow 和 NumPy。
+[C1794 集市](ArtSource/C1794/AncientMarket.blend)与同目录的 SourceTextures 共同构成可编辑场景。[侠客源场景](ArtSource/Quality/Xiake.blend)包含角色、骨架和基础动作。用 Blender 打开侠客场景并运行 `Tools/Blender/polish_xiake_motion.py` 可重新生成游戏动作，在生成的 XiakeMotion.blend 中运行 `Tools/Blender/build_xiake_defense.py` 可生成格挡、弹反和重斩。随后在 Unreal 编辑器运行 `Tools/Unreal/import_xiake_motion.py` 导入。衣料纹样的生成脚本为 `Tools/UI/build_xiake_brocade.py`，使用 Pillow 和 NumPy。
 
 ## 许可
 

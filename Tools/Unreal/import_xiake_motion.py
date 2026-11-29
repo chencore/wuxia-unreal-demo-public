@@ -14,6 +14,10 @@ skeleton = mesh.get_editor_property('skeleton')
 assert skeleton
 unreal.SystemLibrary.execute_console_command(None,'Interchange.FeatureFlags.Import.FBX 0')
 report = {}
+defense_source = root/'ArtSource/Quality/DefenseMotion'
+defense = json.loads((defense_source/'Xiake-manifest.json').read_text())
+for filename, entry in defense.items():
+    manifest[filename.removeprefix('A_Xiake_')] = entry
 for key,entry in manifest.items():
     name = 'A_Xiake_'+key
     options = unreal.FbxImportUI()
@@ -29,7 +33,7 @@ for key,entry in manifest.items():
     anim.import_uniform_scale = 1.0
 
     task = unreal.AssetImportTask()
-    task.filename = str(source/(name+'.fbx'))
+    task.filename = str((defense_source if name in defense else source)/(name+'.fbx'))
     task.destination_path = target
     task.destination_name = name
     task.replace_existing = True

@@ -57,7 +57,7 @@ for role in ('Hero','Warden'):
     bindings = dict(clips)
     if role=='Warden':
         defaults.set_editor_property('use_detailed_enemy_visual',True)
-        bindings['Heavy'] = clips['Attack3']
+        bindings['Heavy'] = load(xiake+'/A_Xiake_Heavy')
     defaults.set_editor_property('hero_clips',bindings)
     assert assets.save_loaded_asset(bp,False)
 unreal.log('RAIN_WARDROBE_OK')
