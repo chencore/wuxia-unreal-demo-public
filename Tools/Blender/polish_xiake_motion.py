@@ -84,6 +84,18 @@ def grounded_gait(kind,phase,duration,velocity,stance,lift,hip_height,pose_weigh
     shifted = (phase+phase_shift)%1
     authored = small_guard(sample_exact(source,shifted))
     pose = blend(guard_body,authored,pose_weight)
+    # The rib cage counters the pelvis; breathing continues between steps.
+    swing = math.sin(math.tau*(phase-.075))
+    breath = math.sin(math.tau*phase)
+    for name,axis,angle in [
+        ('Spine01',(0,0,1),-.064*swing if velocity else .011*breath),
+        ('Spine',(1,0,0),.017*breath if velocity else .026*breath),
+        ('LeftShoulder',(0,0,1),-.035*swing if velocity else .013*breath),
+        ('RightShoulder',(0,0,1),-.023*swing if velocity else -.009*breath),
+        ('neck',(1,0,0),-.012*breath),
+    ]:
+        loc,rot=pose[name]
+        pose[name]=(loc,rot @ Quaternion(rest[name].inverted() @ Vector(axis), angle))
     apply(pose)
     step = duration*velocity*stance
     targets = {}
@@ -121,6 +133,12 @@ def grounded_gait(kind,phase,duration,velocity,stance,lift,hip_height,pose_weigh
     bpy.context.view_layer.update()
     for side,ankle in targets.items():
         pose_leg(side,ankle,.043 if side=='Left' else -.043)
+        cycle=(phase+(0 if side=='Left' else .5))%1
+        if velocity and cycle>stance:
+            t=(cycle-stance)/(1-stance)
+            roll=.22*math.sin(math.tau*t)*math.sin(math.pi*t)
+            foot=bones[side+'Foot']
+            set_world_rotation(foot,Quaternion((1,0,0),roll) @ foot.matrix.to_quaternion())
     return snapshot()
 
 def sword_phrase(keys, phase, direction):
@@ -131,7 +149,7 @@ def sword_phrase(keys, phase, direction):
         pose[bone] = delayed[bone]
     envelope = math.sin(math.pi * phase)**2
     twist = direction * envelope * math.sin(math.tau * (phase - .34))
-    for bone, angle in [('Spine', .11), ('Spine1', .15), ('Head', -.07)]:
+    for bone, angle in [('Spine', .11), ('Spine01', .15), ('Head', -.07)]:
         if bone in pose:
             loc, rot = pose[bone]
             axis = rest[bone].inverted() @ Vector((0,0,1))
